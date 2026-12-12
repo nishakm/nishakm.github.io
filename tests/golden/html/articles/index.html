@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Articles | Nisha Kumar</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<script>(function(d){d.classList.add("js");try{var t=localStorage.theme;if(t==="light"||t==="dark")d.dataset.theme=t}catch(e){}})(document.documentElement)</script>
+<style>:root{color-scheme:light;--bg:#fdf6e3;--fg:#657b83;--head:#586e75;--muted:#657b83;--link:#268bd2;--border:#93a1a1;--date:#6c71c4;--tag:#b58900;--code:#cb4b16;--code-bg:#eee8d5}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#002b36;--fg:#839496;--head:#93a1a1;--muted:#93a1a1;--link:#268bd2;--border:#586e75;--date:#8b90d8;--tag:#b58900;--code:#e8683a;--code-bg:#073642}}:root[data-theme=dark]{color-scheme:dark;--bg:#002b36;--fg:#839496;--head:#93a1a1;--muted:#93a1a1;--link:#268bd2;--border:#586e75;--date:#8b90d8;--tag:#b58900;--code:#e8683a;--code-bg:#073642}body{max-width:40rem;margin:0 auto;padding:2rem 1rem;font:1.05rem/1.6 system-ui,sans-serif;background:var(--bg);color:var(--fg)}h1,h2,h3,strong{color:var(--head)}header,footer{display:flex;flex-wrap:wrap;gap:1rem;align-items:baseline}header{align-items:center}.site-title{display:flex;align-items:center;gap:.5rem;font-weight:700;margin-right:auto;text-decoration:none;color:var(--head)}footer{margin-top:4rem;font-size:.85rem;color:var(--muted)}a{color:var(--link)}nav{display:flex;gap:1rem}nav a{text-decoration:none}nav a[aria-current]{text-decoration:underline}.meta{margin-top:0;font-size:.9rem;color:var(--date)}.meta .tags,.meta .tags a{color:var(--tag)}img,video{max-width:100%;height:auto}pre{overflow-x:auto;padding:1rem;border:1px solid var(--border)}code{color:var(--code)}pre,pre code,pre span{color:var(--code)!important;background-color:var(--code-bg)!important}h2{margin-bottom:0}#theme-toggle{display:none;font:inherit;font-size:.9rem;color:var(--fg);background:0 0;border:1px solid var(--border);border-radius:.25rem;padding:.1rem .5rem;cursor:pointer}.js #theme-toggle{display:inline-block}.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}@media(max-width:30rem){header{row-gap:.5rem}#theme-toggle{order:2}header nav{order:3;flex-basis:100%}}</style>
+
+</head>
+<body>
+  <header>
+    <a href="/" class="site-title"><img src="/cuttlefish.png" alt="" width="48" height="48">Nisha Kumar</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/blog/">Blog</a>
+      <a href="/articles/" aria-current="page">Articles</a>
+    </nav>
+    <button id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+  </header>
+  <main>
+    
+  <h1>Articles</h1>
+  <p>Fixture articles intro.</p>
+
+  
+    <h2><a href="/articles/long-form/">A long form article</a></h2>
+    <p class="meta">
+  <time datetime="2024-02-10">February 10, 2024</time> · <span class="tags"><a href="/tags/hardware/">Hardware</a></span>
+</p>
+
+    <p>Article body. Exists so the articles list and <code>aria-current</code> nav state have something to render.</p>
+  
+
+  </main>
+  <footer>
+    <p>Copyright © 2026 Nisha Kumar. All rights reserved.</p>
+
+  </footer>
+  <script>
+  (function () {
+    var d = document.documentElement, b = document.getElementById("theme-toggle");
+    function cur() { return d.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+    function sync() { var dark = cur() === "dark"; b.setAttribute("aria-pressed", dark); b.textContent = dark ? "Light mode" : "Dark mode"; }
+    b.addEventListener("click", function () {
+      var n = cur() === "dark" ? "light" : "dark";
+      d.dataset.theme = n;
+      try { localStorage.theme = n; } catch (e) {}
+      sync();
+    });
+    sync();
+  })();
+  </script>
+</body>
+</html>
