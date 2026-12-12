@@ -1,0 +1,9 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ range .Pages }}
+    <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+    {{ if .IsPage }}{{ partial "meta.html" . }}{{ end }}
+    {{ .Summary }}
+  {{ end }}
+{{ end }}

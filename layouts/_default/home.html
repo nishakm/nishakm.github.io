@@ -1,0 +1,9 @@
+{{ define "main" }}
+  <h1 class="sr-only">{{ site.Title }}</h1>
+  {{ .Content }}
+  {{ range site.RegularPages }}
+    <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+    {{ partial "meta.html" . }}
+    {{ .Summary }}
+  {{ end }}
+{{ end }}

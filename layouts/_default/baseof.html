@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  {{ partial "head.html" . }}
+</head>
+<body>
+  <header>
+    <a href="/" class="site-title"><img src="/cuttlefish.png" alt="" width="48" height="48">{{ site.Title }}</a>
+    <nav>
+      {{- range site.Menus.main }}
+      <a href="{{ .URL }}"{{ if $.IsMenuCurrent .Menu . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{- end }}
+    </nav>
+    <button id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+  </header>
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer>
+    {{ partial "footer.html" . }}
+  </footer>
+  <script>
+  (function () {
+    var d = document.documentElement, b = document.getElementById("theme-toggle");
+    function cur() { return d.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+    function sync() { var dark = cur() === "dark"; b.setAttribute("aria-pressed", dark); b.textContent = dark ? "Light mode" : "Dark mode"; }
+    b.addEventListener("click", function () {
+      var n = cur() === "dark" ? "light" : "dark";
+      d.dataset.theme = n;
+      try { localStorage.theme = n; } catch (e) {}
+      sync();
+    });
+    sync();
+  })();
+  </script>
+</body>
+</html>

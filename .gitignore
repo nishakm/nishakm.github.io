@@ -1,4 +1,7 @@
-_site
-.sass-cache
-.jekyll-metadata
-npm-debug.log
+.hugo_build.lock
+public/
+resources/
+.test-build/
+.probe/
+__pycache__/
+.claude/settings.local.json

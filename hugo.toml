@@ -1,0 +1,25 @@
+baseURL = 'https://ctlfsh.tech/'
+locale = 'en-us'
+title = 'Nisha Kumar'
+
+[taxonomies]
+tag = 'tags'
+
+# Keep the original youtube-nocookie.com embeds from the old posts.
+[privacy.youtube]
+privacyEnhanced = true
+
+[[menus.main]]
+name = 'Home'
+pageRef = '/'
+weight = 1
+
+[[menus.main]]
+name = 'Blog'
+pageRef = '/blog'
+weight = 2
+
+[[menus.main]]
+name = 'Articles'
+pageRef = '/articles'
+weight = 3
