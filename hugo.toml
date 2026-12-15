@@ -23,3 +23,8 @@ weight = 2
 name = 'Articles'
 pageRef = '/articles'
 weight = 3
+
+[[menus.main]]
+name = 'About'
+pageRef = '/about'
+weight = 4
